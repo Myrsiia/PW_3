@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab3", "Lab3\Lab3.csproj", "{4A137C48-1CED-4414-93B8-73EEEC8095CC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab3Lib", "Lab3Lib\Lab3Lib.csproj", "{AC2E4F54-69E1-473F-B82E-73BF3B3C7C41}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab3Tests", "Lab3Tests\Lab3Tests.csproj", "{8FF6B24F-A14A-4224-876B-6E3D39A320B9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A137C48-1CED-4414-93B8-73EEEC8095CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A137C48-1CED-4414-93B8-73EEEC8095CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A137C48-1CED-4414-93B8-73EEEC8095CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A137C48-1CED-4414-93B8-73EEEC8095CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC2E4F54-69E1-473F-B82E-73BF3B3C7C41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC2E4F54-69E1-473F-B82E-73BF3B3C7C41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC2E4F54-69E1-473F-B82E-73BF3B3C7C41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC2E4F54-69E1-473F-B82E-73BF3B3C7C41}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8FF6B24F-A14A-4224-876B-6E3D39A320B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FF6B24F-A14A-4224-876B-6E3D39A320B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FF6B24F-A14A-4224-876B-6E3D39A320B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FF6B24F-A14A-4224-876B-6E3D39A320B9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E797E162-FE2B-4387-BD72-26527E0535EB}
+	EndGlobalSection
+EndGlobal
